@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"swift package clean && swift build 2>&1\",\"timeout\":60000,\"description\":\"Clean build ios-keychain-patterns after restoring missing files\"}",
+  "error": "Exit code 1\nBuilding for debugging...\n[0/2] Write sources\n[1/2] Write swift-version--58304C5D6DBC2206.txt\n[3/7] Compiling KeychainPatterns TokenRefreshCoordinator.swift\n[4/7] Compiling KeychainPatterns KeychainManager.swift\n[5/7] Compiling KeychainPatterns KeychainWrapper.swift\n[6/7] Emitting module KeychainPatterns\n[7/7] Compiling KeychainPatterns CredentialStore.swift\n/Users/nick/Desktop/blog-series/ios-keychain-patterns/Sources/KeychainPatterns/CredentialStore.swift:68:50: error: escaping clo...",
+  "timestamp": "2026-03-06T06:58:36.310Z",
+  "retry_count": 1
+}
